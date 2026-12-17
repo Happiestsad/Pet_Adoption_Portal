@@ -13,16 +13,6 @@ It provides a clean and intuitive interface, making it easy for users to explore
 - 🧩 Robust error handling and validation for a smooth user experience.  
 - 🎨 Customizable options to adjust features as needed.  
 
-## 🤝 Contributing
-
-Found an issue or have a suggestion? Feel free to open an **issue** or submit a **pull request**.  
-Please follow the project's `code of conduct` when contributing.  
-
-## 📩 Contact
-
-For any inquiries or further information, reach out at:  
-📧 [harihshramm114@gmail.com](mailto:harihshramm114@gmail.com)
-
 ## Screenshots
 <div style="display:flex; gap:10px; flex-wrap: wrap;">
   <img src="assets/1.jpg" alt="Home Screen" width="400"/>
